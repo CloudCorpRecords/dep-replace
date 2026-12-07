@@ -1,0 +1,51 @@
+{
+  "name": "@reneturcios/dep-replace",
+  "version": "1.0.0",
+  "description": "Scan your dependencies for bloat: e18e-style replacements (moment, lodash, chalk and ponyfills) with modern native or smaller swaps. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "dep-replace": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/dep-replace.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/dep-replace#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/dep-replace/issues"
+  },
+  "keywords": [
+    "dependencies",
+    "e18e",
+    "bloat",
+    "bundle-size",
+    "codemod",
+    "cli",
+    "developer-tools",
+    "npm",
+    "refactor",
+    "claude-code",
+    "cursor",
+    "performance"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
